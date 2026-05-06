@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Artifika&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:ital,wght@0,300..700;1,300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-artifika: "Artifika", serif;
+    --font-sansmono: "Spline Sans Mono", monospace;
+    --color-turqoise: #06A69A;
+    --color-peach: #FFD6BA;
+}
